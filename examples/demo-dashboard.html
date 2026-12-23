@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OSS Pulse — example/oss-pulse-demo</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,sans-serif;margin:0;background:#f6f8fa;color:#1f2328}
+main{max-width:860px;margin:0 auto;padding:28px 20px 48px}
+.card{background:#fff;border:1px solid #d1d9e0;border-radius:14px;padding:22px;margin:16px 0;
+box-shadow:0 1px 3px rgba(31,35,40,.06)}
+h1{margin:0 0 4px;font-size:28px} h2{margin-top:4px}
+.sub{color:#59636e} .big{font-size:40px;font-weight:700;fill:#1f2328}
+.lbl{font-size:12px;fill:#59636e} .val{font-size:12px;font-weight:600;fill:#1f2328}
+svg{max-width:100%;height:auto} table{border-collapse:collapse;width:100%}
+td,th{border-bottom:1px solid #eaeef2;padding:8px;text-align:left}
+.flag{border-left:5px solid #bf8700;background:#fff8c5;padding:12px 14px;margin:10px 0;border-radius:8px}
+.flag.critical,.flag.high{border-color:#cf222e;background:#ffebe9}
+.flag p{margin:6px 0} .play{color:#3d444d;font-size:14px}
+.hero{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.grade{font-size:52px;font-weight:800}
+@media (prefers-color-scheme:dark){body{background:#0d1117;color:#e6edf3}
+.card{background:#151b23;border-color:#2a333d}.sub,.lbl{color:#9198a1}
+.big,.val{fill:#e6edf3}.flag{background:#2d2405}.flag.critical,.flag.high{background:#2d0f0e}
+.play{color:#c9d1d9}td,th{border-color:#2a333d}}
+</style></head><body><main>
+<div class="card hero"><div><svg viewBox="0 0 220 124" role="img" aria-label="Composite score"><path d="M26 104 A84 84 0 0 1 194 104" fill="none" stroke="#eaeef2" stroke-width="16"/><path d="M26 104 A84 84 0 0 1 161 37" fill="none" stroke="#bf8700" stroke-width="16"/><text x="110" y="96" text-anchor="middle" class="big">71</text><text x="110" y="116" text-anchor="middle" class="lbl">/ 100</text></svg></div>
+<div><h1>OSS Pulse — example/oss-pulse-demo</h1>
+<p class="sub">Synthetic demo repository (not a real project)</p>
+<p>Grade <span class="grade">C</span> ·
+generated 2026-12-23T01:09:28.801152+00:00</p><p>Benchmark: Healthier than ~60% of the sample cohort. <em>(synthetic sample cohort (illustrative, not measured ecosystem data))</em></p>
+<p>Maintainer load: <strong>low</strong>
+(0/100, heuristic)</p></div></div>
+<div class="card"><h2>Score breakdown</h2><svg viewBox="0 0 560 194" role="img" aria-label="Score breakdown"><text x="0" y="21" class="lbl">Contributor Diversity</text><rect x="190" y="8" width="320" height="16" rx="4" fill="#eaeef2"/><rect x="190" y="8" width="148" height="16" rx="4" fill="#cf222e"/><text x="518" y="21" class="val">46</text><text x="0" y="47" class="lbl">Review Responsiveness</text><rect x="190" y="34" width="320" height="16" rx="4" fill="#eaeef2"/><rect x="190" y="34" width="253" height="16" rx="4" fill="#2da44e"/><text x="518" y="47" class="val">79</text><text x="0" y="73" class="lbl">Issue Health</text><rect x="190" y="60" width="320" height="16" rx="4" fill="#eaeef2"/><rect x="190" y="60" width="149" height="16" rx="4" fill="#cf222e"/><text x="518" y="73" class="val">46</text><text x="0" y="99" class="lbl">Pr Throughput</text><rect x="190" y="86" width="320" height="16" rx="4" fill="#eaeef2"/><rect x="190" y="86" width="215" height="16" rx="4" fill="#bf8700"/><text x="518" y="99" class="val">67</text><text x="0" y="125" class="lbl">Release Cadence</text><rect x="190" y="112" width="320" height="16" rx="4" fill="#eaeef2"/><rect x="190" y="112" width="320" height="16" rx="4" fill="#2da44e"/><text x="518" y="125" class="val">100</text><text x="0" y="151" class="lbl">License Security</text><rect x="190" y="138" width="320" height="16" rx="4" fill="#eaeef2"/><rect x="190" y="138" width="274" height="16" rx="4" fill="#2da44e"/><text x="518" y="151" class="val">86</text><text x="0" y="177" class="lbl">Activity</text><rect x="190" y="164" width="320" height="16" rx="4" fill="#eaeef2"/><rect x="190" y="164" width="320" height="16" rx="4" fill="#2da44e"/><text x="518" y="177" class="val">100</text></svg><h2>Activity trend (commits/month)</h2><svg viewBox="0 0 560 130" role="img" aria-label="Commit trend"><polyline points="20,73 67,68 115,63 162,59 209,54 256,49 304,44 351,39 398,34 445,30 493,25 540,20" fill="none" stroke="#0969da" stroke-width="2.5"/></svg></div>
+<div class="card"><h2>Risk flags &amp; playbooks</h2><div class="flag medium"><strong>[MEDIUM] Stale issue backlog</strong><p>6/10 open issues stale.</p><p class="play">1) Label stale issues needs-info / wontfix / help-wanted. 2) Close duplicates with links. 3) Add a stale-bot with a 30-day warning and an easy reopen path. 4) Hold a monthly triage hour.</p></div><div class="flag medium"><strong>[MEDIUM] Dependency risk</strong><p>Outdated: [&#x27;pyyaml&#x27;, &#x27;legacy-lib&#x27;]; copyleft: [&#x27;legacy-lib&#x27;]; unknown license: none.</p><p class="play">1) Update or replace outdated dependencies. 2) Review copyleft dependencies against your license. 3) Add an SBOM / lockfile and Dependabot version updates.</p></div></div>
+<div class="card"><h2>What-if simulator</h2><table><tr><th>Scenario</th><th>Projected</th><th>Δ</th></tr><tr><td>Close/triage all stale open issues</td><td>76.1</td><td>+5.4</td></tr><tr><td>Add five new contributors with 5% share each</td><td>73.1</td><td>+2.4</td></tr><tr><td>Halve median time to first review</td><td>72.9</td><td>+2.2</td></tr><tr><td>Add a co-maintainer doing 30% of current top-contributor work</td><td>72.2</td><td>+1.5</td></tr><tr><td>Add LICENSE, SECURITY.md, CODEOWNERS, Dependabot, branch protection</td><td>72.1</td><td>+1.4</td></tr><tr><td>Ship a release today</td><td>70.7</td><td>+0.0</td></tr></table><h2>Recommendations</h2><ul><li>Triage 6 stale open issue(s): close, relabel, or comment with next steps.</li></ul></div>
+<p class="sub">Generated by oss-pulse · 6 what-if scenarios ·
+scores are explainable heuristics, not judgements of people.</p>
+</main></body></html>

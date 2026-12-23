@@ -1,0 +1,280 @@
+{
+  "benchmark": {
+    "cohort": "synthetic sample cohort (illustrative, not measured ecosystem data)",
+    "cohort_median": 65,
+    "cohort_p25": 52,
+    "cohort_p75": 77,
+    "cohort_size": 25,
+    "interpretation": "Healthier than ~60% of the sample cohort.",
+    "percentile": 60.0
+  },
+  "breakdown": {
+    "activity": {
+      "contribution": 10.0,
+      "explanation": "Last push 3 days ago; 128 stars, 17 forks.",
+      "score": 100.0,
+      "weight": 0.1
+    },
+    "contributor_diversity": {
+      "contribution": 9.28,
+      "explanation": "Bus factor 2, HHI 0.272, Gini 0.555; top contributor holds 42% of contributions across 8 contributors.",
+      "score": 46.4,
+      "weight": 0.2
+    },
+    "issue_health": {
+      "contribution": 6.97,
+      "explanation": "30/40 issues closed (75%); 6 of 10 open issues are stale (90+ days untouched).",
+      "score": 46.5,
+      "weight": 0.15
+    },
+    "license_security": {
+      "contribution": 8.57,
+      "explanation": "License: MIT. Present: oss license, security policy, codeowners, dependabot, branch protection, contributing guide. Missing: code of conduct.",
+      "score": 85.7,
+      "weight": 0.1
+    },
+    "pr_throughput": {
+      "contribution": 10.06,
+      "explanation": "22 merged, 5 closed unmerged, 3 open; median merge time 36.0h.",
+      "score": 67.1,
+      "weight": 0.15
+    },
+    "release_cadence": {
+      "contribution": 10.0,
+      "explanation": "8 releases, 8 in the last year, median gap 45.0 days, latest 0 days ago.",
+      "score": 100.0,
+      "weight": 0.1
+    },
+    "review_responsiveness": {
+      "contribution": 15.82,
+      "explanation": "Median time to first review 15.0h (p90 24.0h); 100% of PRs received a review.",
+      "score": 79.1,
+      "weight": 0.2
+    }
+  },
+  "burnout": {
+    "level": "low",
+    "load_score": 0,
+    "note": "Heuristic only \u2014 use it to start a conversation, not to label people.",
+    "signals": []
+  },
+  "composite_score": 70.7,
+  "dependency_risk": {
+    "copyleft": [
+      "legacy-lib"
+    ],
+    "outdated": [
+      "pyyaml",
+      "legacy-lib"
+    ],
+    "score": 58.3,
+    "total": 3,
+    "unknown_license": []
+  },
+  "generated_at": "2026-12-23T01:09:28.912127+00:00",
+  "grade": "C",
+  "metrics": {
+    "activity": {
+      "age_days": 720,
+      "archived": false,
+      "days_since_push": 3,
+      "default_branch": "main",
+      "forks": 17,
+      "open_issues_count": 10,
+      "stars": 128
+    },
+    "contributors": {
+      "bus_factor": 2,
+      "contributor_count": 8,
+      "gini": 0.555389,
+      "hhi": 0.27224,
+      "top_3_share": 0.8184,
+      "top_contributor_share": 0.4192,
+      "total_contributions": 1002
+    },
+    "issues": {
+      "close_latency": {
+        "count": 30,
+        "mean_hours": 115.2,
+        "median_hours": 108.0,
+        "p90_hours": 194.4
+      },
+      "close_rate": 0.75,
+      "closed": 30,
+      "open": 10,
+      "stale_issue_numbers": [
+        4,
+        8,
+        12,
+        16,
+        20,
+        24
+      ],
+      "stale_open": 6,
+      "stale_ratio": 0.6,
+      "total": 40
+    },
+    "license_security": {
+      "license_spdx": "MIT",
+      "signals": {
+        "branch_protection": true,
+        "has_code_of_conduct": false,
+        "has_codeowners": true,
+        "has_contributing_guide": true,
+        "has_dependabot": true,
+        "has_oss_license": true,
+        "has_security_policy": true
+      },
+      "signals_present": 6,
+      "signals_total": 7
+    },
+    "pull_requests": {
+      "closed_unmerged": 5,
+      "first_review_latency": {
+        "count": 30,
+        "mean_hours": 15.0,
+        "median_hours": 15.0,
+        "p90_hours": 24.0
+      },
+      "merge_latency": {
+        "count": 22,
+        "mean_hours": 39.82,
+        "median_hours": 36.0,
+        "p90_hours": 70.8
+      },
+      "merge_rate": 0.8148,
+      "merged": 22,
+      "open": 3,
+      "reviewed_ratio": 1.0,
+      "total": 30
+    },
+    "releases": {
+      "days_since_latest": 0,
+      "latest_release_at": "2026-12-23T01:09:28.911419+00:00",
+      "median_gap_days": 45.0,
+      "releases_last_365d": 8,
+      "total": 8
+    }
+  },
+  "plugin_findings": [],
+  "recommendations": [
+    "Triage 6 stale open issue(s): close, relabel, or comment with next steps."
+  ],
+  "repository": {
+    "description": "Synthetic demo repository (not a real project)",
+    "full_name": "example/oss-pulse-demo",
+    "html_url": "https://github.com/example/oss-pulse-demo",
+    "language": "Python"
+  },
+  "risk_flags": [
+    {
+      "code": "stale_backlog",
+      "evidence": "6/10 open issues stale.",
+      "playbook": "1) Label stale issues needs-info / wontfix / help-wanted. 2) Close duplicates with links. 3) Add a stale-bot with a 30-day warning and an easy reopen path. 4) Hold a monthly triage hour.",
+      "severity": "medium",
+      "title": "Stale issue backlog"
+    },
+    {
+      "code": "dependency_risk",
+      "evidence": "Outdated: ['pyyaml', 'legacy-lib']; copyleft: ['legacy-lib']; unknown license: none.",
+      "playbook": "1) Update or replace outdated dependencies. 2) Review copyleft dependencies against your license. 3) Add an SBOM / lockfile and Dependabot version updates.",
+      "severity": "medium",
+      "title": "Dependency risk"
+    }
+  ],
+  "statistics": {
+    "activity_trends": {
+      "commits": {
+        "direction": "rising",
+        "distribution": {
+          "count": 12,
+          "iqr": 16.5,
+          "mad": 9.0,
+          "max": 56.0,
+          "mean": 39.5,
+          "median": 39.5,
+          "min": 23.0,
+          "outliers": [],
+          "p25": 31.25,
+          "p75": 47.75,
+          "p90": 52.7,
+          "p95": 54.35,
+          "p99": 55.67,
+          "stdev": 10.356
+        },
+        "intercept": 23.0,
+        "points": 12,
+        "r_squared": 1.0,
+        "slope": 3.0
+      },
+      "issues_opened": {
+        "direction": "rising",
+        "distribution": {
+          "count": 12,
+          "iqr": 5.5,
+          "mad": 3.0,
+          "max": 17.0,
+          "mean": 11.5,
+          "median": 11.5,
+          "min": 6.0,
+          "outliers": [],
+          "p25": 8.75,
+          "p75": 14.25,
+          "p90": 15.9,
+          "p95": 16.45,
+          "p99": 16.89,
+          "stdev": 3.452
+        },
+        "intercept": 6.0,
+        "points": 12,
+        "r_squared": 1.0,
+        "slope": 1.0
+      },
+      "prs_merged": {
+        "direction": "rising",
+        "distribution": {
+          "count": 12,
+          "iqr": 5.5,
+          "mad": 3.0,
+          "max": 16.0,
+          "mean": 10.5,
+          "median": 10.5,
+          "min": 5.0,
+          "outliers": [],
+          "p25": 7.75,
+          "p75": 13.25,
+          "p90": 14.9,
+          "p95": 15.45,
+          "p99": 15.89,
+          "stdev": 3.452
+        },
+        "intercept": 5.0,
+        "points": 12,
+        "r_squared": 1.0,
+        "slope": 1.0
+      }
+    },
+    "contributions_distribution": {
+      "count": 8,
+      "iqr": 143.0,
+      "mad": 49.0,
+      "max": 420.0,
+      "mean": 125.25,
+      "median": 62.5,
+      "min": 9.0,
+      "outliers": [
+        {
+          "index": 0,
+          "modified_z": 4.921,
+          "value": 420.0
+        }
+      ],
+      "p25": 27.0,
+      "p75": 170.0,
+      "p90": 308.0,
+      "p95": 364.0,
+      "p99": 408.8,
+      "stdev": 135.936
+    }
+  }
+}
